@@ -23,4 +23,4 @@ pandas, NumPy, Matplotlib, Seaborn, scikit-learn
 - `UberDataset.csv`: the dataset
 
 ## Dataset
-Dataset and project idea from the GeeksforGeeks tutorial "Uber Rides Data Analysis using Python".
+"My Uber Drives – 2016" public dataset from Kaggle (1,155 rides of a single user).
